@@ -1,9 +1,47 @@
+# Introduction
 
-All these tools will run on Linux as well as Windows. You could try to download the free community edition of IBM DB2 V11.5.7 database from the IBM Website at this link:
+This repository contains the documentation to create the http://www.williambunnellfamily.org/ site originally created by Claude Bunnell.  It is free and contains about 40,000 Bonnell/Bunnell/Burnell/etc individuals.
+
+With Claude's passing this is being done to preserve this information and hopefully share it with future generations.  More background information can be found at https://www.bunnellfamily.com/ 
+
+Steven Bunnell updated the site to use a more modern tech stack.
+
+# Building the site from scratch
+
+All the tools used will run on Linux as well as Windows.  To start the setup steps are manual.
+
+## Environment 
+
+There are many ways this could be done.  
+
+* First we start with a Mac
+* Create a VMware Fusion Player Personal Use License - [VMware Fusion Player – Personal Use License](https://customerconnect.vmware.com/web/vmware/evalcenter?p=fusion-player-personal)
+* Install VMware Fusion Player
+
+* Create Redhat Developers Account [https://sso.redhat.com/auth/realms/redhat-external/protocol/openid-connect/registrations?client_id=rhd-web&redirect_uri=https%3A%2F%2Fdevelopers.redhat.com](Create a Red Hat account)
+* Download rhel-8.6-x86_64-dvd.iso
+
+* Run VMware fusion > New 
+* Drag rhel-8.6-x86_64-dvd.iso to install
+* Continue
+* Check Use Easy Install
+* Account Name:
+* Password:
+* Check Make your home folder accessible to the virtual machine
+* The virtual machine can Read & Write
+* Virtual Machine > Hard Disk (NVMe) 
+* Set Disk size to 100GB 
+* Continue
+
+## IBM DB2 Free Community Edition
+
+You could try to download the free community edition of IBM DB2 V11.5.7 database from the IBM Website at this link:
 
 https://www.ibm.com/account/reg/us-en/signup?formid=urx-33669
 
 You just have to set up a no cost account with IBM that gives you access to the free developer version of most of their products and more importantly all the technical information needed to use it.. The community edition is limited to using 16 GB of memory but that is 100 times more than needed. If you can get this installed, I will send you some scripts that create the database properly and another that loads all the data from the IXF files I sent you earlier. You can have the database created and loaded in under 10 minutes.
+
+## Websphere Liberty Server
 
 You can then download the Websphere Liberty Server - developers edition from the following link:
 
