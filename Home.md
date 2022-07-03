@@ -76,7 +76,8 @@ To complete the setup of the Liberty Server:
 
 You should then be ready to open the eclipse workspace. You may need to adjust the location of the Liberty Server runtime directory to begin testing.
 
-DB2 installation
+Installing the Db2 server by using the Db2 Setup wizard (Linux and UNIX)
+https://www.ibm.com/docs/en/db2/11.5?topic=idds-installing-db2-servers-by-using-db2-setup-wizard-linux-unix
 
 ./dbsetup
 New Install
