@@ -118,4 +118,15 @@ db2inst1 on port 25010
 
 /opt/ibm/db2/V11.5/bin/db2val
 
+`[root@localhost server_dec]# /opt/ibm/db2/V11.5/bin/db2val`
+`DBI1379I  The db2val command is running. This can take several minutes.`
+
+`DBI1335I  Installation file validation for the DB2 copy installed at`
+      `/opt/ibm/db2/V11.5 was successful.`
+
+`DBI1343I  The db2val command completed successfully. For details, see`
+      `the log file /tmp/db2val-220703_002831.log.`
+
+
+
 First steps db2fs
