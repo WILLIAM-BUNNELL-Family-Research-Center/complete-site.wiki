@@ -76,3 +76,45 @@ To complete the setup of the Liberty Server:
 
 You should then be ready to open the eclipse workspace. You may need to adjust the location of the Liberty Server runtime directory to begin testing.
 
+DB2 installation
+
+./dbsetup
+New Install
+DB2 Version 11.5.7.0 Server Editions
+Next
+Directory: /opt/ibm/db2/V11.5
+Install: Typical
+Create Instance: selected
+Agree to Terms
+
+Instance Owner
+Username: dbinst1
+Use default UID: selected
+Groupname: db2iadm1
+Use default GID: selected
+passwd: 
+Home directory: /home/db2inst1
+
+Fenced User
+Username: db2fenc1
+Use default GID
+Group name: db2adm1
+Use default GID
+Password
+Home dir: /home/db2fenc1
+
+Install and save in response file: /root/db2server.rsp
+
+Finish
+
+/tmp/db2setup.log
+/tmp/db2setup.err
+
+Post Install Steps
+
+The start using DB2 you need to logon usin a valid user ID such as db2inst1
+db2inst1 on port 25010
+
+/opt/ibm/db2/V11.5/bin/db2val
+
+First steps db2fs
