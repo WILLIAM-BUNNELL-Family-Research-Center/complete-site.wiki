@@ -49,6 +49,39 @@ https://www.ibm.com/support/pages/websphere-liberty-developers?mhsrc=ibmsearch_a
 
 This page also has a link to the latest version of Eclipse for Enterprise Java Developers. Once installed, you can use Eclipse to install the WebSphere Liberty Plugin tools (free).. When you get that far I will just send you a copy of my current eclipse workspace that is already configured for Websphere Liberty as a test server.
 
+===
+tar xvzf Shared/PACKAGES/eclipse-jee-2021-09-R-linux-gtk-x86_64.tar.gz
+./eclipse
+Workspace: /home/dbonnell/bunnell/eclipse-workspace
+
+[Launch Eclipse Marketplace](https://www.ibm.com/support/pages/websphere-liberty-developers?mhsrc=ibmsearch_a&mhq=Liberty%20download)
+
+Installing from within Eclipse
+To install WebSphere Liberty using Eclipse:
+
+Open the Servers view in Eclipse (if not visible in the menu select Window > View > Others then enter servers in the Show View dialog and click OK.
+Right click in the servers view.
+Click New > Server
+Select IBM > Liberty Server and click Next. If this option is not visible install the WebSphere Developer Tools using the instructions below.
+Select the Install from an archive or a repository radio button and click Next.
+Enter a file path into the destination path field.
+Select the Download and install a new runtime environment from ibm.com radio button.
+Select a Liberty Runtime install from the list.
+Click Next on this screen and the next.
+Accept the license agreement.
+Click Finish.
+
+
+
+WebSphere Liberty for developers
+https://www.ibm.com/support/pages/websphere-liberty-developers?mhsrc=ibmsearch_a&mhq=Liberty%20download
+
+
+
+
+
+
+
 Try this link to download the database files and definitions. Also included are the Eclipse workspace and some files to the Liberty server.
 
 https://1drv.ms/u/s!AvOhZTvGZ5_mj1rgciX8nGbhbD3l?e=dK9REC
