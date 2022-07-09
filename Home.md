@@ -54,6 +54,16 @@ tar xvzf Shared/PACKAGES/eclipse-jee-2021-09-R-linux-gtk-x86_64.tar.gz
 ./eclipse
 Workspace: /home/dbonnell/bunnell/eclipse-workspace
 
+https://hantsy.github.io/jakartaee8-starter-boilerplate/03run-openliberty-eclipse.html
+
+Follow the following steps to install Open Liberty Developer Tools plugin into Eclipse IDE.
+
+Open Eclipse Marketplace from Help-> Eclipse Marketplace menu.
+Type Liberty in the search box and hit Enter to search it.
+In the result list, find IBM Liberty Developer Tools , then click Install button to start the installation.
+After it is installed, restart Eclipse IDE to apply the plugin.
+
+
 [Launch Eclipse Marketplace](https://www.ibm.com/support/pages/websphere-liberty-developers?mhsrc=ibmsearch_a&mhq=Liberty%20download)
 
 Installing from within Eclipse
