@@ -105,7 +105,14 @@ Here are some steps to get started.
 5. Create Stored Procedures using the following commands:
 * db2batch -d GEN -a db2admin/db2admin -l @ -f CreateSchema.db
 * db2batch -d GEN -a db2admin/db2admin -l @ -f DropSchema.db
-* db2batch -d GEN -a db2admin/db2admin -l @ -f TraceLine.db2TMP6
+  db2batch -d GEN -f /tmp/TMPMM.tbl
+  db2batch -d GEN -f /tmp/TMPMMSS.tbl
+  db2batch -d GEN -f /tmp/TMPNN.tbl
+
+  db2batch -d GEN -a db2admin/db2admin -l @ -f TraceLine.db2
+
+  db2 -tvf /tmp/Load.db2
+
 
 Next you need to load the data. In the same command window, change directory to the folder with the ixf files and load the data with command: **db2batch -d GEN -a db2admin/db2admin -f Load.db2**
 
